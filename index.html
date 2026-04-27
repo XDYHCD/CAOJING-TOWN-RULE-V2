@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>古县治场景拼图</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="title">
+      <h1>古县治<br>场景拼图</h1>
+    </section>
+
+    <section id="board" class="board"></section>
+
+    <section class="info">
+      <div>
+        <span>步数</span>
+        <strong id="steps">0</strong>
+      </div>
+      <div>
+        <span>完成度</span>
+        <strong id="progress">0/9</strong>
+      </div>
+    </section>
+
+    <button id="shuffleBtn" class="btn">打乱拼图，重新开始</button>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="stamp">探索完成</div>
+      <h2>拼图完成！</h2>
+      <p>你已成功复原古县治场景。</p>
+      <button id="againBtn" class="btn">再玩一次</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
